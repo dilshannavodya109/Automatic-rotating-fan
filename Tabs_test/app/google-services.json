@@ -29,7 +29,7 @@
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyCy5fNfacmeKp6E7_KADhCwsI4ru6E5p_w"
+            "current_key": "${API_KEY}"
         }
       ],
       "services": {

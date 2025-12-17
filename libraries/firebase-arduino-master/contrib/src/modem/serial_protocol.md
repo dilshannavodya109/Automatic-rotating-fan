@@ -205,13 +205,13 @@ Called to start communicating with Firebase Cloud Messaging, it requires a serve
 	-ERROR_MISSING_SERVER_KEY
 	-ERROR_PARSING_ARGUMENTS
 ###Examples
-	>> BEGIN_MSG AIzaSyCk4GtbBa-XMQbc5TyT5oe1KnH71M-2lAZ
+	>> BEGIN_MSG API_KEY
 	<< +OK
-	>> BEGIN_MSG AIzaSyCk4GtbBa-XMQbc5TyT5oe1KnH71M-2lAZ topic=iot_updates high_priority=true time_to_live=3600
+	>> BEGIN_MSG API_KEY topic=iot_updates high_priority=true time_to_live=3600
 	<< +OK
 	>> BEGIN_MSG 
 	<< +ERROR_MISSING_SERVER_KEY
-	>> BEGIN_MSG AIzaSyCk4GtbBa-XMQbc5TyT5oe1KnH71M-2lAZ topic = iot_updates
+	>> BEGIN_MSG API_KEY topic = iot_updates
 	<< +ERROR_PARSING_ARGUMENTS // Can't have spaces in arguments.
 
 ## MSG
